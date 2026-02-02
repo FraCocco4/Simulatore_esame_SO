@@ -1,0 +1,59 @@
+[
+  {
+    "domanda": "La FAT",
+    "opzioni": [
+      "Occupa una quantità di memoria che non varia al variare del numero di blocchi liberi",
+      "E' una variante della allocazione indicizzata",
+      "Ha un elemento per ogni blocco del disco e ciascun elemento contiene la dimensione e la posizione del blocco",
+      "Ha un elemento per ogni blocco del disco ed è indicizzata dal numero del blocco",
+      "E acronimo di File Allocation Table",
+      "Raggruppa nel disco i puntatori ai vari blocchi del file"
+    ],
+    "soluzioni": [
+      "Ha un elemento per ogni blocco del disco ed è indicizzata dal numero del blocco",
+      "Occupa una quantità di memoria che non varia al variare del numero di blocchi liberi",
+      "E acronimo di File Allocation Table"
+    ],
+    "tipologia": "multiple"
+  },
+  {
+    "domanda": "Nel caso di paginazione con utilizzo della TLB, con alpha=0,5, Tmem=500 ns e epsilon=10 ns:",
+    "opzioni": [],
+    "soluzioni": ["760"],
+    "tipologia": "aperta"
+  },
+  {
+    "domanda": "Un sistema di elaborazione ha 64 Megabyte di memoria fisica di primo livello, l'indirizzamento è su 26 bit, e la dimensione di una riga della tabella delle pagine è di 14 bit. Quale è il numero di bit del displacement (o offset) che rappresenta una parte dell'indirizzo logico.",
+    "opzioni": [],
+    "soluzioni": ["12"],
+    "tipologia": "aperta"
+  },
+  {
+    "domanda": "L'architettura di un calcolatore ha 8 Megabyte di memoria massima di primo livello, l'indirizzamento è su 26 bit, e la dimensione di una riga della tabella delle pagine è di 15 bit. Quale è la dimensione in byte di una pagina",
+    "opzioni": [],
+    "soluzioni": ["256"],
+    "tipologia": "aperta"
+  },
+  {
+    "domanda": "Per la gestione dei blocchi liberi del filesystem",
+    "opzioni": [
+      "Utilizzando una bitmap si ottimizza il caso di disco molto pieno rispetto all'uso dell'allocazione indicizzata",
+      "Quando si usa la bitmap è utile una ISA che preveda istruzioni di salto basate su singolo bit",
+      "Si può usare una bitmap",
+      "Si può usare l'allocazione indicizzata insieme a una bitmap",
+      "Utilizzando l'allocazione indicizzata si ottimizza il caso di disco pieno rispetto all'uso di una bitmap"
+    ],
+    "soluzioni": [
+      "Si può usare una bitmap",
+      "Quando si usa la bitmap è utile una ISA che preveda istruzioni di salto basate su singolo bit",
+      "Utilizzando l'allocazione indicizzata si ottimizza il caso di disco pieno rispetto all'uso di una bitmap"
+    ],
+    "tipologia": "multiple"
+  },
+  {
+    "domanda": "Si supponga di avere un processo caratterizzato da un codice di 234 Kbyte, un'area dati di 258 Kbyte e uno stack di 66 Kbyte. Si consideri che diversi segmenti non possono condividere la stessa pagina. Si ipotizzi che la macchina fisica possa avere 128 Megabyte di memoria massima teorica, che l'indirizzamento logico sia su 22 bit, e che il processo sia tutto in memoria durante l'esecuzione. La memoria è organizzata a pagine, con pagine di 8 Kbyte. Quante sono le righe valide della tabella delle pagine del processo?",
+    "opzioni": [],
+    "soluzioni": ["72"],
+    "tipologia": "aperta"
+  }
+]
